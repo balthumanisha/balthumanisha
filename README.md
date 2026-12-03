@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Manisha Balthu 👋
 
-<!--
-**balthumanisha/balthumanisha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ✨ B.Tech 3rd Year | CSM Student | Aspiring Developer
 
-Here are some ideas to get you started:
+Hi! I'm Manisha from Suryapet, Telangana. Currently pursuing B.Tech in Computer Science (AI & ML) and learning to build cool things with code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌱 What I'm Learning
+- Python
+- HTML, CSS
+- Java
+- Git & GitHub
+
+### 💡 What I Love
+- Learning new technologies
+- Solving problems
+- Building small projects
+
+### 📫 Connect With Me
+- 📍 Suryapet, Telangana, India
+
+---
+
+> "Every expert was once a beginner." ✨
